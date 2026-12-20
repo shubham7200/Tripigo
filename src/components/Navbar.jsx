@@ -13,6 +13,7 @@ const navigation = [
   { name: "Explore", path: "/explore" },
   { name: "AI Planner", path: "/planner" },
   { name: "My Trips", path: "/my-trips" },
+  { name: "Contact", path: "/contact" },
 ];
 
 const Navbar = () => {

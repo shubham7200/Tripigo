@@ -1,10 +1,11 @@
 
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-import { Sparkles, Compass, Plane, ArrowLeft } from "lucide-react";
+import { Compass, ArrowLeft } from "lucide-react";
 
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import Home from "./pages/Home";
+import Contact from "./pages/Contact";
 import Explore from "./pages/Explore";
 import Planner from "./pages/Planner";
 import MyTrips from "./pages/MyTrips";
@@ -55,6 +56,7 @@ function App() {
         <div className="flex-1">
           <Routes>
             <Route path="/" element={<Home />} />
+            <Route path="/contact" element={<Contact />} />
 
             <Route path="/explore" element={<Explore />} />
 

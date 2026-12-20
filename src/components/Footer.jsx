@@ -98,13 +98,13 @@ const Footer = () => {
                 Our features
               </a>
 
-              <a
-                href="mailto:hello@tripigo.example"
+              <Link
+                to="/contact"
                 className="group flex items-center gap-1 hover:text-white"
               >
-                Contact us
+                Contact Us
                 <ArrowUpRight size={13} />
-              </a>
+              </Link>
             </div>
           </div>
         </div>
