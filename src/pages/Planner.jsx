@@ -227,7 +227,7 @@ const Planner = () => {
       {/* PLANNER CONTENT */}
 
       <section className="mx-auto max-w-[1440px] px-5 py-12 md:px-10 md:py-16 lg:px-16">
-        <div className="grid gap-10 lg:grid-cols-[1fr_360px]">
+        <div className="grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,1fr)_360px]">
           {/* FORM */}
 
           <div>
@@ -529,7 +529,7 @@ const Planner = () => {
               )}
 
               {itinerary && (
-                <div className="mt-6 rounded-2xl border border-slate-200 bg-white p-5 sm:p-7">
+                <div className="mt-6 border-t border-slate-200 pt-5 wrap-anywhere sm:rounded-2xl sm:border sm:p-7">
                   <div className="mb-5 flex items-start justify-between gap-3">
                     <div className="flex items-center gap-3">
                       <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-brand-50 text-brand-600">
@@ -595,7 +595,7 @@ const Planner = () => {
                       </div>
                     </div>
 
-                    <div className="rounded-2xl border border-slate-200 bg-white p-4 sm:p-6">
+                    <div className="border-t border-slate-200 pt-4 sm:rounded-2xl sm:border sm:p-6">
                       <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
                         <div>
                           <p className="text-xs font-bold uppercase tracking-[1.5px] text-brand-600">
@@ -629,7 +629,7 @@ const Planner = () => {
                         </div>
                       </div>
 
-                      <article className="tripigo-markdown text-sm leading-7 text-slate-600">
+                      <article className="tripigo-markdown text-sm leading-7 text-slate-600 [&_pre]:whitespace-pre-wrap">
                         <ReactMarkdown
                           remarkPlugins={[remarkGfm]}
                           components={{
